@@ -1,0 +1,120 @@
+<svg width="1180" height="860" viewBox="0 0 1180 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1180" height="860" rx="40" fill="#09070E"/>
+  <rect x="86" y="46" width="1032" height="638" rx="34" fill="url(#panel)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="86" y="46" width="1032" height="54" rx="34" fill="url(#topbar)"/>
+  <circle cx="112" cy="73" r="8" fill="#FF6B6B"/>
+  <circle cx="136" cy="73" r="8" fill="#FBBF24"/>
+  <circle cx="160" cy="73" r="8" fill="#4ADE80"/>
+  <rect x="388" y="58" width="424" height="28" rx="14" fill="rgba(255,255,255,0.06)"/>
+  <rect x="100" y="114" width="192" height="552" rx="24" fill="url(#sidebar)" stroke="rgba(255,255,255,0.05)"/>
+  <rect x="116" y="146" width="160" height="46" rx="12" fill="url(#active)"/>
+  <g opacity="0.84" fill="#F5F2FF">
+    <rect x="142" y="124" width="112" height="12" rx="6"/>
+    <rect x="142" y="159" width="82" height="10" rx="5"/>
+    <rect x="142" y="209" width="88" height="9" rx="4.5"/>
+    <rect x="142" y="257" width="102" height="9" rx="4.5"/>
+    <rect x="142" y="305" width="84" height="9" rx="4.5"/>
+    <rect x="142" y="353" width="96" height="9" rx="4.5"/>
+    <rect x="142" y="401" width="70" height="9" rx="4.5"/>
+    <rect x="142" y="449" width="78" height="9" rx="4.5"/>
+  </g>
+  <rect x="326" y="120" width="462" height="356" rx="24" fill="url(#card)" stroke="rgba(255,255,255,0.05)"/>
+  <rect x="810" y="120" width="258" height="356" rx="24" fill="url(#card)" stroke="rgba(255,255,255,0.05)"/>
+  <rect x="326" y="498" width="274" height="168" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.05)"/>
+  <rect x="622" y="498" width="246" height="168" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.05)"/>
+  <rect x="888" y="498" width="180" height="168" rx="22" fill="url(#card)" stroke="rgba(255,255,255,0.05)"/>
+  <g fill="#F8F7FC">
+    <rect x="344" y="140" width="228" height="14" rx="7"/>
+    <rect x="344" y="174" width="236" height="8" rx="4" opacity="0.58"/>
+    <rect x="828" y="144" width="132" height="14" rx="7"/>
+    <rect x="344" y="516" width="122" height="14" rx="7"/>
+    <rect x="642" y="516" width="154" height="14" rx="7"/>
+    <rect x="906" y="516" width="118" height="14" rx="7"/>
+  </g>
+  <g opacity="0.95">
+    <rect x="362" y="206" width="40" height="40" rx="16" fill="url(#pill)"/>
+    <rect x="512" y="206" width="40" height="40" rx="16" fill="url(#pill)"/>
+    <rect x="662" y="206" width="40" height="40" rx="16" fill="url(#pill)"/>
+    <rect x="412" y="212" width="86" height="10" rx="5" fill="#F8F7FC" opacity="0.76"/>
+    <rect x="412" y="230" width="64" height="14" rx="7" fill="#F8F7FC"/>
+    <rect x="562" y="212" width="72" height="10" rx="5" fill="#F8F7FC" opacity="0.76"/>
+    <rect x="562" y="230" width="42" height="14" rx="7" fill="#F8F7FC"/>
+    <rect x="712" y="212" width="76" height="10" rx="5" fill="#F8F7FC" opacity="0.76"/>
+    <rect x="712" y="230" width="54" height="14" rx="7" fill="#F8F7FC"/>
+  </g>
+  <path d="M352 402C382 356 426 376 448 338C468 304 510 356 540 322C566 292 602 344 640 322C680 300 724 330 758 314C790 300 820 336 852 314" stroke="#D069FF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M352 402C382 356 426 376 448 338C468 304 510 356 540 322C566 292 602 344 640 322C680 300 724 330 758 314C790 300 820 336 852 314V420H352V402Z" fill="url(#chartGlow)" opacity="0.72"/>
+  <g opacity="0.88">
+    <rect x="344" y="548" width="120" height="8" rx="4" fill="#A855F7"/>
+    <rect x="344" y="576" width="176" height="8" rx="4" fill="#F8F7FC" opacity="0.2"/>
+    <rect x="344" y="612" width="100" height="8" rx="4" fill="#A855F7"/>
+    <rect x="344" y="640" width="150" height="8" rx="4" fill="#F8F7FC" opacity="0.2"/>
+    <rect x="760" y="552" width="76" height="76" rx="38" fill="url(#donutBack)"/>
+    <circle cx="798" cy="590" r="38" stroke="#F59E0B" stroke-width="14" stroke-dasharray="54 220" transform="rotate(-90 798 590)"/>
+    <circle cx="798" cy="590" r="38" stroke="#EC4899" stroke-width="14" stroke-dasharray="42 220" stroke-dashoffset="-58" transform="rotate(-90 798 590)"/>
+  </g>
+  <g opacity="0.92">
+    <rect x="830" y="190" width="24" height="24" rx="12" fill="url(#pill)"/>
+    <rect x="868" y="194" width="110" height="8" rx="4" fill="#F8F7FC"/>
+    <rect x="868" y="210" width="94" height="8" rx="4" fill="#F8F7FC" opacity="0.18"/>
+    <rect x="830" y="250" width="24" height="24" rx="12" fill="url(#pill)"/>
+    <rect x="868" y="254" width="128" height="8" rx="4" fill="#F8F7FC"/>
+    <rect x="868" y="270" width="86" height="8" rx="4" fill="#F8F7FC" opacity="0.18"/>
+    <rect x="830" y="310" width="24" height="24" rx="12" fill="url(#pill)"/>
+    <rect x="868" y="314" width="122" height="8" rx="4" fill="#F8F7FC"/>
+    <rect x="868" y="330" width="92" height="8" rx="4" fill="#F8F7FC" opacity="0.18"/>
+    <rect x="830" y="370" width="24" height="24" rx="12" fill="#22C55E"/>
+    <rect x="868" y="374" width="112" height="8" rx="4" fill="#F8F7FC"/>
+    <rect x="868" y="390" width="78" height="8" rx="4" fill="#F8F7FC" opacity="0.18"/>
+  </g>
+  <rect x="10" y="430" width="180" height="380" rx="34" fill="url(#phone)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="60" y="444" width="80" height="16" rx="8" fill="#07070A"/>
+  <rect x="30" y="474" width="140" height="306" rx="24" fill="rgba(255,255,255,0.02)"/>
+  <g fill="#F8F7FC">
+    <rect x="38" y="496" width="104" height="12" rx="6"/>
+    <rect x="38" y="516" width="90" height="7" rx="3.5" opacity="0.5"/>
+    <rect x="38" y="544" width="44" height="28" rx="14" fill="url(#pill)"/>
+    <rect x="38" y="584" width="100" height="58" rx="16" fill="rgba(255,255,255,0.03)"/>
+    <path d="M48 628C58 612 72 622 80 606C88 592 98 614 108 604C116 596 126 608 138 600" stroke="#D069FF" stroke-width="3" stroke-linecap="round"/>
+    <rect x="38" y="664" width="100" height="94" rx="18" fill="rgba(255,255,255,0.03)"/>
+  </g>
+  <defs>
+    <linearGradient id="panel" x1="602" y1="46" x2="602" y2="684" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#120C1B"/>
+      <stop offset="1" stop-color="#08070E"/>
+    </linearGradient>
+    <linearGradient id="topbar" x1="86" y1="73" x2="1118" y2="73" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#231233"/>
+      <stop offset="0.5" stop-color="#2E1844"/>
+      <stop offset="1" stop-color="#221230"/>
+    </linearGradient>
+    <linearGradient id="sidebar" x1="196" y1="114" x2="196" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#110D19"/>
+      <stop offset="1" stop-color="#0A0810"/>
+    </linearGradient>
+    <linearGradient id="active" x1="116" y1="169" x2="276" y2="169" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B42F7"/>
+      <stop offset="1" stop-color="#B65BFF"/>
+    </linearGradient>
+    <linearGradient id="card" x1="697" y1="120" x2="697" y2="666" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#110D18"/>
+      <stop offset="1" stop-color="#0B0811"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="362" y1="206" x2="402" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#C026D3"/>
+    </linearGradient>
+    <linearGradient id="chartGlow" x1="602" y1="314" x2="602" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D069FF" stop-opacity="0.46"/>
+      <stop offset="1" stop-color="#D069FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="donutBack" x1="760" y1="552" x2="836" y2="628" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#442162"/>
+      <stop offset="1" stop-color="#612A8B"/>
+    </linearGradient>
+    <linearGradient id="phone" x1="100" y1="430" x2="100" y2="810" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B1540"/>
+      <stop offset="1" stop-color="#0E1230"/>
+    </linearGradient>
+  </defs>
+</svg>

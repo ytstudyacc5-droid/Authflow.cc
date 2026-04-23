@@ -1,0 +1,18 @@
+<svg width="720" height="480" viewBox="0 0 720 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="480" rx="28" fill="#090A12"/>
+  <rect x="16" y="16" width="688" height="448" rx="18" fill="#0D0F1A" stroke="#1F2740"/>
+  <circle cx="360" cy="240" r="140" fill="url(#paint0_radial)"/>
+  <circle cx="360" cy="240" r="100" fill="#10162A" stroke="#5865F2" stroke-width="2"/>
+  <circle cx="360" cy="240" r="66" fill="#111A33" stroke="#00D4FF" stroke-width="2"/>
+  <path d="M332 244L354 266L392 224" stroke="#00D4FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="72" y="92" width="180" height="16" rx="8" fill="#1A2140"/>
+  <rect x="72" y="124" width="130" height="12" rx="6" fill="#18294A"/>
+  <rect x="468" y="348" width="184" height="16" rx="8" fill="#341F52"/>
+  <rect x="500" y="378" width="152" height="12" rx="6" fill="#2D1852"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(360 240) rotate(90) scale(140)">
+      <stop stop-color="#7C00FF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7C00FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

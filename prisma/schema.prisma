@@ -1,0 +1,131 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Guild {
+  id        String            @id
+  name      String
+  icon      String?
+  roleId    String
+  ownerId   String
+  ownerUserId String?
+  botToken  String?
+  createdAt DateTime          @default(now())
+  users     VerifiedUser[]
+  logs      VerificationLog[]
+  pullLogs  PullLog[]
+  ownerUser AppUser?          @relation(fields: [ownerUserId], references: [id])
+}
+
+model VerifiedUser {
+  id            String   @id @default(cuid())
+  discordId     String
+  username      String
+  discriminator String
+  email         String
+  avatar        String?
+  accessToken   String
+  refreshToken  String
+  scopes        String[]
+  guildId       String
+  guild         Guild    @relation(fields: [guildId], references: [id])
+  verifiedAt    DateTime @default(now())
+  lastIp        String
+  pulled        Boolean  @default(false)
+  lastPulledAt  DateTime?
+
+  @@unique([discordId, guildId])
+  @@index([email])
+  @@index([lastIp])
+  @@index([guildId])
+}
+
+model VerificationLog {
+  id        String             @id @default(cuid())
+  discordId String?
+  email     String?
+  ipAddress String
+  userAgent String?
+  guildId   String?
+  guild     Guild?             @relation(fields: [guildId], references: [id])
+  status    VerificationStatus
+  reason    String?
+  createdAt DateTime           @default(now())
+
+  @@index([ipAddress])
+  @@index([email])
+  @@index([discordId])
+}
+
+enum VerificationStatus {
+  SUCCESS
+  DENIED_BLACKLIST_EMAIL
+  DENIED_BLACKLIST_IP
+  FAILED_OAUTH
+  FAILED_ROLE
+}
+
+model PullLog {
+  id           String   @id @default(cuid())
+  guildId      String
+  guild        Guild    @relation(fields: [guildId], references: [id])
+  initiatedBy  String   @default("admin")
+  totalMembers Int
+  successCount Int
+  failedCount  Int
+  skippedCount Int
+  startedAt    DateTime @default(now())
+  completedAt  DateTime?
+
+  @@index([guildId])
+}
+
+model BlacklistedEmail {
+  id      String   @id @default(cuid())
+  email   String   @unique
+  reason  String?
+  addedBy String?
+  addedAt DateTime @default(now())
+
+  @@index([email])
+}
+
+model BlacklistedIp {
+  id        String   @id @default(cuid())
+  ipAddress String   @unique
+  reason    String?
+  addedBy   String?
+  addedAt   DateTime @default(now())
+
+  @@index([ipAddress])
+}
+
+model AppUser {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  guilds       Guild[]
+}
+
+model DeletedGuildBackup {
+  id          String   @id @default(cuid())
+  guildId     String
+  guildName   String
+  payloadJson String
+  deletedBy   String
+  deletedAt   DateTime @default(now())
+
+  @@index([guildId])
+}
